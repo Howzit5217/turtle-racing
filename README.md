@@ -3,7 +3,7 @@
 **Play it: https://howzit5217.github.io/turtle-racing/**
 
 A 3D turtle racing game drawn entirely by turtles. Sixteen courses, five cups, four
-racers, fifteen items, Grand Prix, single race and time trial.
+racers, thirteen items, Grand Prix, single race and time trial.
 
 | Key | What it does |
 | --- | --- |
