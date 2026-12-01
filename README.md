@@ -2,15 +2,16 @@
 
 **Play it: https://howzit5217.github.io/turtle-racing/**
 
-A 3D turtle racing game drawn entirely by turtles. Eight courses, four racers,
-fifteen items, Grand Prix, single race and time trial.
+A 3D turtle racing game drawn entirely by turtles. Sixteen courses, five cups, four
+racers, fifteen items, Grand Prix, single race and time trial.
 
 | Key | What it does |
 | --- | --- |
-| Arrows or WASD | Drive |
-| Space | Hop, and hold in a corner to drift |
+| Mouse | Click any button, or your item to use it |
+| Arrows or WASD | Drive (it goes by itself while Auto Go is on) |
+| Space or Z | Hold with an arrow to drift, let go for a boost |
 | Shift or E | Use your item |
-| C | Change view |
+| C | Change the camera |
 | Esc or P | Pause |
 | F11, M | Full screen, sound |
 
