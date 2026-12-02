@@ -8,7 +8,9 @@ courses under the sea where you swim up and down. Grand Prix, single race and ti
 In a Grand Prix you start each race where you finished the last, against rivals of
 different levels, with turtle items like the Fishing Hook, Fishing Line and Hatchlings.
 Every cup has a trophy of its own, every turtle its own emblem, and a statistics page
-keeps your whole career. It plays on a computer or on a phone or tablet.
+keeps your whole career. Race at 50cc, 100cc or 150cc, and on four courses bounce across
+the water from one toadstool, lily pad or sweet to the next for a big shortcut, if you can.
+It plays on a computer or on a phone or tablet.
 
 | Key | What it does |
 | --- | --- |
