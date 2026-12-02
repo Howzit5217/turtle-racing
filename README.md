@@ -6,15 +6,16 @@ A turtle racing game drawn entirely by turtles. Thirty-two courses from one star
 six, nine cups, twelve turtles to race as (four in every race), thirteen items, and four
 courses under the sea where you swim up and down. Grand Prix, single race and time trial.
 In a Grand Prix you start each race where you finished the last, against rivals of
-different levels, with turtle items like the Fishing Hook, Fishing Line and Hatchlings,
-and a statistics page keeps your whole career.
+different levels, with turtle items like the Fishing Hook, Fishing Line and Hatchlings.
+Every cup has a trophy of its own, every turtle its own emblem, and a statistics page
+keeps your whole career.
 
 | Key | What it does |
 | --- | --- |
 | Mouse | Click any button, or your item to use it |
 | Arrows or WASD | Steer and brake (your turtle goes by itself); under water Up and Down swim |
-| Space | Hold with an arrow to drift, let go for a boost; in the air, with an arrow, a barrel roll |
-| Shift | Use your item |
+| Shift | Hold with an arrow to drift, let go for a boost; in the air, with an arrow, a barrel roll |
+| Space | Use your item |
 | C | Change the camera |
 | Esc or P | Pause, with every setting |
 | F11, M | Full screen, sound |
