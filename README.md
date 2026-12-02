@@ -1,10 +1,12 @@
-# Turtle Racing 3D
+# Turtle Racing
 
 **Play it: https://howzit5217.github.io/turtle-racing/**
 
-A 3D turtle racing game drawn entirely by turtles. Thirty-two courses from one star to
+A turtle racing game drawn entirely by turtles. Thirty-two courses from one star to
 six, nine cups, twelve turtles to race as (four in every race), thirteen items, and four
 courses under the sea where you swim up and down. Grand Prix, single race and time trial.
+In a Grand Prix you start each race where you finished the last, against rivals of
+different levels, with turtle items like the Fishing Hook, Fishing Line and Hatchlings.
 
 | Key | What it does |
 | --- | --- |
