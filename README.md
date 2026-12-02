@@ -9,10 +9,9 @@ courses under the sea where you swim up and down. Grand Prix, single race and ti
 | Key | What it does |
 | --- | --- |
 | Mouse | Click any button, or your item to use it |
-| Arrows or WASD | Drive (it goes by itself while Auto Go is on) |
-| Space or Z | Hold with an arrow to drift, let go for a boost; in the air, with an arrow, a barrel roll |
-| Shift or E | Use your item |
-| Q and E, under water | Swim up and dive down (the item is on Shift or X there) |
+| Arrows or WASD | Steer and brake (your turtle goes by itself); under water Up and Down swim |
+| Space | Hold with an arrow to drift, let go for a boost; in the air, with an arrow, a barrel roll |
+| Shift | Use your item |
 | C | Change the camera |
 | Esc or P | Pause, with every setting |
 | F11, M | Full screen, sound |
