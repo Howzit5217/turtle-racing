@@ -12,6 +12,11 @@ keeps your whole career. Race at 50cc, 100cc or 150cc, and on four courses bounc
 the water from one toadstool, lily pad or sweet to the next for a big shortcut, if you can.
 It plays on a computer or on a phone or tablet.
 
+**Windows version:** [TurtleRacing.exe](https://github.com/Howzit5217/turtle-racing/releases/latest/download/TurtleRacing.exe)
+(also the download tile on the title screen, or Play With Friends). Its rooms find friends on the same Wi-Fi with no
+internet needed, and it updates itself when a new version is out. Windows may say it does not know the program yet:
+choose More info, then Run anyway. The first time you host or join a room, let it through the firewall.
+
 | Key | What it does |
 | --- | --- |
 | Mouse | Click any button, or your item to use it |
@@ -28,3 +33,5 @@ This repository holds only the playable build of the game.
 The `py` folder is [Pyodide](https://github.com/pyodide/pyodide) 314.0.8, used under the
 Mozilla Public License 2.0. The page also carries the Python standard library, used under
 the [Python Software Foundation License](https://docs.python.org/3/license.html).
+The Windows version is packed with [PyInstaller](https://pyinstaller.org) and carries Python and Tcl/Tk, each under
+its own license.
