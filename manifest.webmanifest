@@ -1,0 +1,23 @@
+{
+  "name": "Turtle Racing",
+  "short_name": "Turtle Racing",
+  "description": "A turtle kart racer: cups, time trials and races with friends.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c2a35",
+  "theme_color": "#0c2a35",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
