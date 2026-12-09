@@ -1,6 +1,8 @@
 # Turtle Racing
 
-**Play it: https://howzit5217.github.io/turtle-racing/**
+**Turtle Racing has moved: play it at https://turtleracinggame.com/**
+
+The old address still works: it brings your saved progress along and takes you there.
 
 A turtle racing game drawn entirely by turtles. Thirty-two courses from one star to
 six, nine cups, twelve turtles to race as (four in every race), thirteen items, and four
@@ -40,7 +42,7 @@ iPad, Share, then Add to Home Screen in Safari.
 | F11, M | Full screen, sound |
 | On a touch screen | Drag left and right to steer (all the way to drift), flick up to use your item (down to throw it back), tap to hop, tap the buttons for the rest |
 
-This repository holds only the playable build of the game.
+This repository holds the computer versions' downloads and the page that sends the old address on to turtleracinggame.com.
 
 The `py` folder is [Pyodide](https://github.com/pyodide/pyodide) 314.0.8, used under the
 Mozilla Public License 2.0. The page also carries the Python standard library, used under
