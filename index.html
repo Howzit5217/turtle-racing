@@ -5,22 +5,23 @@
 <title>Turtle Racing</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0c2a35">
-<link rel="canonical" href="https://turtleracinggame.com/">
+<link rel="canonical" href="https://howzitstudio.com/turtleracing/">
 <link rel="manifest" href="manifest.webmanifest">
-<noscript><meta http-equiv="refresh" content="0; url=https://turtleracinggame.com/"></noscript>
+<noscript><meta http-equiv="refresh" content="0; url=https://howzitstudio.com/turtleracing/"></noscript>
 <style>html, body { margin: 0; height: 100%; background: #0c2a35; }</style>
 </head>
 <body>
 <script>
-// Turtle Racing is at turtleracinggame.com now.  A browser keeps a game's save under the address it was played at,
+// Turtle Racing is at howzitstudio.com/turtleracing/ now, in Howzit Studio's game library (2026-12-15; the address in
+// between, turtleracinggame.com, is gone).  A browser keeps a game's save under the address it was played at,
 // so this page hands this browser's save to the new address (in pieces, if it is a big one: the pieces travel in
 // the part of the address after "#", which never leaves the browser), then goes on there.  Only once the new
 // address says it has the save is it marked as moved here; until then every visit tries again.
 (() => {
-  const NEW = "https://turtleracinggame.com/";
+  const NEW = "https://howzitstudio.com/turtleracing/";
   const KEYS = ["turtle-racing", "turtle-racing-3d"];   // the save, and the one from before the game's name changed
-  const DONE = "turtle-racing-moved";
-  const HOLD = "turtle-racing-move";
+  const DONE = "turtle-racing-moved-studio";     // (a new mark: a save sent before went to turtleracinggame.com)
+  const HOLD = "turtle-racing-move-studio";
   const PIECE = 150000;                                 // letters a trip: well inside every browser's address limit
   const q = new URLSearchParams(location.search);
   let keep, held;
