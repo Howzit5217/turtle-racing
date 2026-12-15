@@ -1,13 +1,16 @@
 # Turtle Racing
 
-**Turtle Racing has moved: play it at https://turtleracinggame.com/**
+**Play it in the browser: https://howzitstudio.com/turtleracing/**, in [Howzit Studio](https://howzitstudio.com/)'s game library.
 
-The old address still works: it brings your saved progress along and takes you there.
+The old addresses (this page's and turtleracinggame.com) still work: they bring your saved progress along and take you there.
 
-A turtle racing game drawn entirely by turtles. Thirty-two courses from one star to
-six, nine cups, twelve turtles to race as (four in every race), thirteen items, and four
-courses under the sea where you swim up and down. Grand Prix, single race, time trial, and rooms of up to
-thirty-two friends, raced for points or as a tournament down to a one-on-one final.
+A turtle racing game drawn entirely by turtles. Forty-eight courses, from gentle to
+fiendish (twelve where the road splits into two or three routes, one of them inside a whale), twelve cups and a Grand Tour of them all,
+twelve turtles to race as (four in every race), eighteen items, and four courses under the sea where you swim
+up and down. Grand Prix, single race, time trial, rooms of up to
+thirty-two friends (a six-digit code), raced for points or as a tournament down to a one-on-one final (with one
+life each, or two), and Race Anyone: one button finds a race with turtles from anywhere, and your Tide rating rises
+and falls with how you finish against real players (the top 50 are on its screen).
 In a Grand Prix you start each race where you finished the last, against rivals of
 different levels, with turtle items like the Fishing Hook, Fishing Line and Hatchlings.
 Every cup has a trophy of its own, every turtle its own emblem, and a statistics page
@@ -42,7 +45,8 @@ iPad, Share, then Add to Home Screen in Safari.
 | F11, M | Full screen, sound |
 | On a touch screen | Drag left and right to steer (all the way to drift), flick up to use your item (down to throw it back), tap to hop, tap the buttons for the rest |
 
-This repository holds the computer versions' downloads and the page that sends the old address on to turtleracinggame.com.
+This repository holds the computer versions' downloads and the page that sends this old address on (by way of
+turtleracinggame.com, which hands saves over to the game's home at howzitstudio.com/turtleracing/).
 
 The `py` folder is [Pyodide](https://github.com/pyodide/pyodide) 314.0.8, used under the
 Mozilla Public License 2.0. The page also carries the Python standard library, used under
